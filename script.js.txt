@@ -1,0 +1,6 @@
+// Simple demo message when the form is submitted
+document.getElementById('contactForm').addEventListener('submit', function(e) {
+  e.preventDefault();
+  alert('Thanks, your message has been sent (demo only).');
+  this.reset();
+});
